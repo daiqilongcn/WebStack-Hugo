@@ -439,6 +439,10 @@
           logo: youtube.png
           url: https://www.youtube.com/
           description: 全球最大的视频分享平台。
+        - title: 斗鱼TV
+          logo: https://www.douyu.com/favicon.ico
+          url: https://www.douyu.com/
+          description: 斗鱼，热门游戏与娱乐直播平台。
     - term: 游戏竞技
       links:
         - title: 百度贴吧

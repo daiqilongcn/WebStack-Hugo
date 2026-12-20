@@ -659,6 +659,10 @@
         
     - term: 谷歌插件
       links:
+        - title: 沉浸式翻译
+          url: https://immersivetranslate.com/zh-Hans/
+          logo: https://immersivetranslate.com/assets/desktop-landing/logo.png
+          description: 双语对照网页翻译扩展。
         - title: wappalyzer
           url: https://www.wappalyzer.com/
           logo: wappalyzer.png
